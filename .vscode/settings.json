@@ -1,0 +1,13 @@
+{
+  "writerHelper.enabled": true,
+  "writerHelper.docs.characters.path": "e:\\workspace\\video\\设定\\人物设定.md",
+  "writerHelper.docs.scenes.path": "e:\\workspace\\video\\设定\\场景设定.md",
+  "writerHelper.docs.items.path": "e:\\workspace\\video\\设定\\物品设定.md",
+  "writerHelper.docs.skills.path": "e:\\workspace\\video\\设定\\技能设定.md",
+  "writerHelper.docs.factions.path": "e:\\workspace\\video\\设定\\势力设定.md",
+  "writerHelper.configPaths.world": "e:\\workspace\\video\\设定\\世界设定.md",
+  "writerHelper.outline.paths": ["e:\\workspace\\video\\大纲\\大纲.md"],
+  "writerHelper.detailed.paths": ["e:\\workspace\\video\\大纲\\细纲.md"],
+  "writerHelper.chapterSummary.dirs": ["章节"],
+  "writerHelper.chapterSummary.outputDir": "章节概述"
+}
